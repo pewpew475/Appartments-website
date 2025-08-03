@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Nueve Apartments • Luxury Living Redefined</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <span class="brand-text">NUEVE</span>
+                    <span class="brand-subtitle">LUXURY APARTMENTS</span>
+                </a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">HOME</a>
+                <div class="nav-dropdown">
+                    <span class="nav-link">APARTMENTS</span>
+                    <div class="dropdown-content">
+                        <a href="classic.html">CLASSIC</a>
+                        <a href="mini.html">MINI</a>
+                    </div>
+                </div>
+                <a href="experiences.html" class="nav-link">EXPERIENCES</a>
+                <a href="neighborhood.html" class="nav-link">NEIGHBORHOOD</a>
+                <a href="location.html" class="nav-link">LOCATION</a>
+                <a href="contact.html" class="nav-link">CONTACT</a>
+            </div>
+            <div class="nav-right">
+                <div class="nav-language">
+                    <a href="#" class="lang-link active">EN</a>
+                    <a href="#" class="lang-link">FR</a>
+                </div>
+                <div class="nav-auth">
+                    <a href="login.html" class="auth-btn login-btn">LOGIN</a>
+                    <a href="booking.html" class="auth-btn signup-btn">BOOK NOW</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Experience the art of</span>
+                    <span class="title-line highlight">luxury living</span>
+                </h1>
+                <p class="hero-subtitle">Discover exceptional apartments in the heart of the city</p>
+                <div class="hero-cta">
+                    <a href="booking.html" class="cta-btn primary-btn">Book Your Stay</a>
+                    <a href="#virtual-tours" class="cta-btn secondary-btn">Virtual Tour</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-images">
+            <div class="container">
+                <div class="hero-image-grid">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=240&h=300&fit=crop" alt="Luxury apartment interior" class="hero-img">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=240&h=300&fit=crop" alt="Modern apartment living room" class="hero-img">
+                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=240&h=300&fit=crop" alt="Elegant bedroom" class="hero-img">
+                    <img src="https://images.unsplash.com/photo-1600566753196-4632a9b8c2c9?w=240&h=300&fit=crop" alt="Luxury bathroom" class="hero-img">
+                    <img src="https://images.unsplash.com/photo-1600607687644-a11c56388a0c?w=240&h=300&fit=crop" alt="Modern kitchen" class="hero-img">
+                    <img src="https://images.unsplash.com/photo-1600573472553-59333e5fcbd7?w=240&h=300&fit=crop" alt="City view from apartment" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="featured-properties">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Properties</h2>
+            <div class="properties-grid">
+                <div class="property-card reveal">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=250&fit=crop" alt="Classic Apartment">
+                        <span class="property-badge">FEATURED</span>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">Classic Apartment</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Downtown District
+                        </p>
+                        <div class="property-features">
+                            <span class="feature">
+                                <i class="fas fa-bed"></i>
+                                2 Bedrooms
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-bath"></i>
+                                2 Bathrooms
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                1200 sq ft
+                            </span>
+                        </div>
+                        <div class="property-price">$250/night</div>
+                        <p class="property-description">
+                            Spacious luxury apartment with stunning city views, modern amenities, and elegant finishes throughout.
+                        </p>
+                        <a href="classic.html" class="property-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="property-card reveal">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=250&fit=crop" alt="Mini Apartment">
+                        <span class="property-badge">POPULAR</span>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">Mini Apartment</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Seafront District
+                        </p>
+                        <div class="property-features">
+                            <span class="feature">
+                                <i class="fas fa-bed"></i>
+                                1 Bedroom
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-bath"></i>
+                                1 Bathroom
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                800 sq ft
+                            </span>
+                        </div>
+                        <div class="property-price">$180/night</div>
+                        <p class="property-description">
+                            Cozy yet luxurious apartment with private terrace and breathtaking sea views, perfect for couples.
+                        </p>
+                        <a href="mini.html" class="property-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="property-card reveal">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753196-4632a9b8c2c9?w=400&h=250&fit=crop" alt="Penthouse Suite">
+                        <span class="property-badge">NEW</span>
+                    </div>
+                    <div class="property-details">
+                        <h3 class="property-title">Penthouse Suite</h3>
+                        <p class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Skyline District
+                        </p>
+                        <div class="property-features">
+                            <span class="feature">
+                                <i class="fas fa-bed"></i>
+                                3 Bedrooms
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-bath"></i>
+                                3 Bathrooms
+                            </span>
+                            <span class="feature">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                2000 sq ft
+                            </span>
+                        </div>
+                        <div class="property-price">$450/night</div>
+                        <p class="property-description">
+                            Ultimate luxury penthouse with panoramic city views, private rooftop terrace, and premium amenities.
+                        </p>
+                        <a href="penthouse.html" class="property-link">
+                            View Details <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Highlights Section -->
+    <section class="neighborhood-highlights">
+        <div class="container">
+            <h2 class="section-title reveal">Neighborhood Highlights</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card reveal">
+                    <div class="highlight-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="highlight-title">Dining & Cuisine</h3>
+                    <p class="highlight-description">
+                        World-class restaurants, cozy cafés, and vibrant food markets within walking distance of your apartment.
+                    </p>
+                </div>
+                
+                <div class="highlight-card reveal">
+                    <div class="highlight-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3 class="highlight-title">Shopping District</h3>
+                    <p class="highlight-description">
+                        Premium shopping boutiques, luxury brands, and local artisan shops just steps away from your door.
+                    </p>
+                </div>
+                
+                <div class="highlight-card reveal">
+                    <div class="highlight-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3 class="highlight-title">Cultural Landmarks</h3>
+                    <p class="highlight-description">
+                        Museums, galleries, theaters, and historic sites that showcase the rich cultural heritage of the city.
+                    </p>
+                </div>
+                
+                <div class="highlight-card reveal">
+                    <div class="highlight-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3 class="highlight-title">Beach & Recreation</h3>
+                    <p class="highlight-description">
+                        Pristine beaches, waterfront parks, and recreational facilities for outdoor activities and relaxation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Tours Section -->
+    <section class="virtual-tours">
+        <div class="container">
+            <h2 class="section-title reveal">Virtual Tours</h2>
+            <div class="tours-grid">
+                <div class="tour-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" alt="Classic Apartment Tour">
+                    <div class="tour-play">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="tour-overlay">
+                        <h3 class="tour-title">Classic Apartment</h3>
+                        <p class="tour-description">Explore our spacious 2-bedroom luxury apartment</p>
+                    </div>
+                </div>
+                
+                <div class="tour-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop" alt="Mini Apartment Tour">
+                    <div class="tour-play">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="tour-overlay">
+                        <h3 class="tour-title">Mini Apartment</h3>
+                        <p class="tour-description">Discover our cozy 1-bedroom with sea views</p>
+                    </div>
+                </div>
+                
+                <div class="tour-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600566753196-4632a9b8c2c9?w=400&h=300&fit=crop" alt="Building Amenities Tour">
+                    <div class="tour-play">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="tour-overlay">
+                        <h3 class="tour-title">Building Amenities</h3>
+                        <p class="tour-description">Tour our premium facilities and common areas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Availability Section -->
+    <section class="pricing-availability">
+        <div class="container">
+            <h2 class="section-title reveal">Pricing & Availability</h2>
+            <div class="pricing-container">
+                <div class="pricing-info reveal">
+                    <h3>Current Rates</h3>
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Property Type</th>
+                                <th>Nightly Rate</th>
+                                <th>Weekly Rate</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Classic Apartment</td>
+                                <td class="price">$250</td>
+                                <td class="price">$1,600</td>
+                            </tr>
+                            <tr>
+                                <td>Mini Apartment</td>
+                                <td class="price">$180</td>
+                                <td class="price">$1,200</td>
+                            </tr>
+                            <tr>
+                                <td>Penthouse Suite</td>
+                                <td class="price">$450</td>
+                                <td class="price">$2,800</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Special Offer:</strong> Book 7+ nights and get 10% off!</p>
+                </div>
+                
+                <div class="availability-calendar reveal">
+                    <div class="calendar-header">
+                        <h3 class="calendar-title">December 2023</h3>
+                        <div class="calendar-nav">
+                            <button class="calendar-btn"><i class="fas fa-chevron-left"></i></button>
+                            <button class="calendar-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-day">Sun</div>
+                        <div class="calendar-day">Mon</div>
+                        <div class="calendar-day">Tue</div>
+                        <div class="calendar-day">Wed</div>
+                        <div class="calendar-day">Thu</div>
+                        <div class="calendar-day">Fri</div>
+                        <div class="calendar-day">Sat</div>
+                        
+                        <div class="calendar-day">1</div>
+                        <div class="calendar-day available">2</div>
+                        <div class="calendar-day available">3</div>
+                        <div class="calendar-day booked">4</div>
+                        <div class="calendar-day booked">5</div>
+                        <div class="calendar-day available">6</div>
+                        <div class="calendar-day available">7</div>
+                        
+                        <div class="calendar-day available">8</div>
+                        <div class="calendar-day available">9</div>
+                        <div class="calendar-day booked">10</div>
+                        <div class="calendar-day booked">11</div>
+                        <div class="calendar-day available">12</div>
+                        <div class="calendar-day available">13</div>
+                        <div class="calendar-day available">14</div>
+                    </div>
+                    <div class="calendar-legend">
+                        <div class="legend-item">
+                            <div class="legend-color" style="background-color: rgba(165, 143, 114, 0.1);"></div>
+                            <span>Available</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background-color: rgba(255, 0, 0, 0.1);"></div>
+                            <span>Booked</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title reveal">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>What is included in the rental price?</h3>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All rentals include WiFi, utilities, weekly housekeeping, access to building amenities, and 24/7 concierge service. Premium properties also include complimentary breakfast and airport transfers.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>What is your cancellation policy?</h3>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer flexible cancellation policies. Cancel up to 48 hours before check-in for a full refund. Cancellations within 48 hours are subject to a one-night charge. Special event dates may have different policies.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Are pets allowed?</h3>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We welcome well-behaved pets in select apartments. A pet fee of $50 per stay applies, and we require proof of vaccinations. Please contact us in advance to arrange pet-friendly accommodations.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>What amenities are available in the building?</h3>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our building features a fitness center, rooftop terrace, swimming pool, spa, business center, and secure parking. Residents also have access to 24/7 security and concierge services.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>How do I check in and check out?</h3>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Check-in is from 3:00 PM to 11:00 PM, and check-out is by 11:00 AM. We offer contactless check-in via our mobile app, and our concierge team is available to assist with luggage storage and early/late check-ins when possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title reveal">Our Philosophy</h2>
+            <div class="about-content">
+                <p class="about-text reveal">
+                    At Nueve Apartments, we believe that true luxury lies in the details. Our distinctive apartments are designed with an emphasis on comfort, style, and functionality, offering you a unique accommodation experience that feels like home.
+                </p>
+                <p class="about-text reveal">
+                    Whether you prefer the spaciousness of <strong>Classic</strong>, with its two bedrooms and comfortable balcony overlooking a central street, or the more compact luxury of <strong>Mini</strong>, which features a large private terrace with stunning sea views, both options guarantee an unforgettable stay.
+                </p>
+                <p class="about-text reveal">
+                    With modern decoration, earthy tones, and all the amenities you need, our apartments are ideal for families, couples, or business travelers. Relax, enjoy your space, and discover the city at your own pace.
+                </p>
+            </div>
+            <div class="apartment-links reveal">
+                <a href="classic.html" class="apartment-link">
+                    <h3>CLASSIC</h3>
+                </a>
+                <a href="mini.html" class="apartment-link">
+                    <h3>MINI</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title reveal">Gallery</h2>
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-tab="classic">CLASSIC</button>
+                <button class="gallery-tab" data-tab="mini">MINI</button>
+                <button class="gallery-tab" data-tab="amenities">AMENITIES</button>
+            </div>
+            <div class="gallery-grid" id="classic-gallery">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=768&h=1152&fit=crop" alt="Classic apartment living room">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=768&h=960&fit=crop" alt="Classic apartment bedroom">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=768&h=960&fit=crop" alt="Classic apartment kitchen">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600566753196-4632a9b8c2c9?w=768&h=960&fit=crop" alt="Classic apartment bathroom">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687644-a11c56388a0c?w=768&h=960&fit=crop" alt="Classic apartment dining area">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1600573472553-59333e5fcbd7?w=768&h=960&fit=crop" alt="Classic apartment balcony view">
+                </div>
+            </div>
+            <div class="gallery-grid hidden" id="mini-gallery">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=819&h=1024&fit=crop" alt="Mini apartment living area">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=819&h=1024&fit=crop" alt="Mini apartment bedroom">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=819&h=1024&fit=crop" alt="Mini apartment kitchen">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=819&h=1024&fit=crop" alt="Mini apartment terrace">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=819&h=1024&fit=crop" alt="Mini apartment bathroom">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=819&h=1024&fit=crop" alt="Mini apartment sea view">
+                </div>
+            </div>
+            <div class="gallery-grid hidden" id="amenities-gallery">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=768&h=960&fit=crop" alt="Swimming pool">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=768&h=960&fit=crop" alt="Fitness center">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=768&h=960&fit=crop" alt="Rooftop terrace">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=768&h=960&fit=crop" alt="Spa facilities">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=768&h=960&fit=crop" alt="Business center">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=768&h=960&fit=crop" alt="Lounge area">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities">
+        <div class="container">
+            <h2 class="section-title reveal">Amenities</h2>
+            <p class="amenities-subtitle reveal">Each apartment offers a unique accommodation experience with thoughtfully curated amenities</p>
+            <div class="amenities-grid">
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-wifi"></i></div>
+                    <span>High-Speed WiFi</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-snowflake"></i></div>
+                    <span>Air Conditioning</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-thermometer-three-quarters"></i></div>
+                    <span>Heating System</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-utensils"></i></div>
+                    <span>Fully Equipped Kitchen</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-tv"></i></div>
+                    <span>Smart TV</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-umbrella-beach"></i></div>
+                    <span>Private Balcony</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-water"></i></div>
+                    <span>Beach Access</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-tshirt"></i></div>
+                    <span>Washer & Dryer</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-dumbbell"></i></div>
+                    <span>Fitness Center</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-swimming-pool"></i></div>
+                    <span>Swimming Pool</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-spa"></i></div>
+                    <span>Spa Services</span>
+                </div>
+                <div class="amenity-item reveal">
+                    <div class="amenity-icon"><i class="fas fa-concierge-bell"></i></div>
+                    <span>24/7 Concierge</span>
+                </div>
+            </div>
+            <div class="book-now-section reveal">
+                <a href="booking.html" class="book-now-btn">Book Your Stay</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title reveal">Guest Experiences</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">Our stay at Nueve Apartments was absolutely perfect. The attention to detail in the Classic apartment made our vacation truly special. The location was ideal, and the balcony view was breathtaking.</p>
+                        <h4 class="testimonial-author">Sarah & Michael Johnson</h4>
+                        <p class="testimonial-role">From London, UK</p>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">The Mini apartment exceeded all our expectations. The private terrace with sea views was worth every penny. We loved the modern design and how everything was thoughtfully arranged for our comfort.</p>
+                        <h4 class="testimonial-author">Emma Rodriguez</h4>
+                        <p class="testimonial-role">From Barcelona, Spain</p>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">As frequent travelers, we can confidently say Nueve Apartments offers one of the best accommodation experiences we've had. The combination of luxury and homely comfort is rare to find.</p>
+                        <h4 class="testimonial-author">Thomas & Jennifer Chen</h4>
+                        <p class="testimonial-role">From Toronto, Canada</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <div class="testimonial-dot active"></div>
+                <div class="testimonial-dot"></div>
+                <div class="testimonial-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <h2 class="section-title reveal">Prime Location</h2>
+            <div class="location-content">
+                <div class="location-text">
+                    <p>Nueve Apartments are situated in the heart of the city, offering the perfect balance between vibrant urban life and peaceful relaxation.</p>
+                    <p>Our location provides easy access to the best restaurants, cultural landmarks, shopping districts, and beautiful beaches, all within walking distance.</p>
+                    
+                    <div class="location-highlights">
+                        <div class="highlight-item reveal">
+                            <div class="highlight-icon"><i class="fas fa-utensils"></i></div>
+                            <div>
+                                <h4>Gourmet Dining</h4>
+                                <p>5-minute walk to top-rated restaurants</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item reveal">
+                            <div class="highlight-icon"><i class="fas fa-umbrella-beach"></i></div>
+                            <div>
+                                <h4>Beach Access</h4>
+                                <p>10-minute walk to pristine beaches</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item reveal">
+                            <div class="highlight-icon"><i class="fas fa-subway"></i></div>
+                            <div>
+                                <h4>Public Transport</h4>
+                                <p>2-minute walk to metro station</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map reveal">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215256017566!2d-73.9878449241365!3d40.7484409713899!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1689784299812!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="section-title">Stay Updated</h2>
+            <p class="newsletter-subtitle">Subscribe to our newsletter for exclusive offers, travel tips, and the latest updates from Nueve Apartments.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" class="newsletter-input" required>
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NUEVE</h3>
+                    <p>123 Luxury Avenue<br>Downtown District<br>City, Country 10001</p>
+                </div>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <span class="contact-label">Mail</span>
+                        <a href="mailto:hello@nueveapartments.com">hello@nueveapartments.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">social</span>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Pinterest</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>apartments</h4>
+                        <a href="classic.html">CLASSIC</a>
+                        <a href="mini.html">MINI</a>
+                    </div>
+                    <div class="footer-section">
+                        <a href="experiences.html">EXPERIENCES</a>
+                        <a href="location.html">LOCATION</a>
+                        <a href="contact.html">CONTACT</a>
+                        <a href="privacy.html">PRIVACY</a>
+                        <span>COOKIES</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Nueve Apartments. All rights reserved.</p>
+                <a href="#" class="footer-credit">MADE BY Pratyush Pushkar</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+<script>
+     // Loading Screen
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loadingScreen').classList.add('hidden');
+            }, 1000);
+        });
+
+        // Create Floating Particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                
+                // Random size
+                const size = Math.random() * 5 + 2;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                
+                // Random position
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                
+                // Random animation duration
+                particle.style.animationDuration = (Math.random() * 20 + 10) + 's';
+                particle.style.animationDelay = Math.random() * 5 + 's';
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        createParticles();
+
+        // Custom Cursor
+        const cursor = document.getElementById('cursor');
+        const cursorFollower = document.getElementById('cursorFollower');
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            
+            setTimeout(() => {
+                cursorFollower.style.left = e.clientX + 'px';
+                cursorFollower.style.top = e.clientY + 'px';
+            }, 100);
+        });
+
+        // Hide cursor on interactive elements
+        const interactiveElements = document.querySelectorAll('a, button, .property-card, .tour-card');
+        interactiveElements.forEach(element => {
+            element.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                cursorFollower.style.transform = 'translate(-50%, -50%) scale(1.5)';
+            });
+            
+            element.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'translate(-50%, -50%) scale(1)';
+                cursorFollower.style.transform = 'translate(-50%, -50%) scale(1)';
+            });
+        });
+
+        // Navbar Hide/Show on Scroll
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                navbar.classList.add('hidden');
+            } else {
+                navbar.classList.remove('hidden');
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Scroll Reveal Animation
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Initial check
+
+        // Gallery Tab Functionality
+        const galleryTabs = document.querySelectorAll('.gallery-tab');
+        const galleryGrids = {
+            classic: document.getElementById('classic-gallery'),
+            mini: document.getElementById('mini-gallery'),
+            amenities: document.getElementById('amenities-gallery')
+        };
+
+        galleryTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                galleryTabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                tab.classList.add('active');
+                
+                // Hide all galleries
+                Object.values(galleryGrids).forEach(grid => grid.classList.add('hidden'));
+                // Show selected gallery
+                const tabName = tab.getAttribute('data-tab');
+                galleryGrids[tabName].classList.remove('hidden');
+                
+                // Reveal gallery items
+                const galleryItems = galleryGrids[tabName].querySelectorAll('.gallery-item');
+                galleryItems.forEach((item, index) => {
+                    setTimeout(() => {
+                        item.classList.add('active');
+                    }, index * 100);
+                });
+            });
+        });
+
+        // FAQ Functionality
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                // Toggle active class
+                item.classList.toggle('active');
+                
+                // Close other items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Testimonial Slider
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('.testimonial-slide');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        const slider = document.querySelector('.testimonial-slider');
+
+        function showTestimonial(index) {
+            slider.style.transform = `translateX(-${index * 100}%)`;
+            
+            // Update dots
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[index].classList.add('active');
+            
+            currentTestimonial = index;
+        }
+
+        // Dot navigation
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showTestimonial(index);
+            });
+        });
+
+        // Auto-rotate testimonials
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }, 5000);
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Virtual Tour Cards Click Handler
+        const tourCards = document.querySelectorAll('.tour-card');
+        tourCards.forEach(card => {
+            card.addEventListener('click', () => {
+                // In a real implementation, this would open a modal or navigate to a video page
+                const tourTitle = card.querySelector('.tour-title').textContent;
+                alert(`Virtual tour for "${tourTitle}" would open here. This would typically open a video player or 360° tour.`);
+            });
+        });
+
+        // Parallax Effect for Hero Section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            const heroBg = document.querySelector('.hero-bg');
+            
+            if (hero && heroBg) {
+                heroBg.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Newsletter Form Submission
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            alert(`Thank you for subscribing with email: ${email}. You'll receive our latest updates and exclusive offers!`);
+            this.reset();
+        });
+
+        // Add hover effect to property cards
+        const propertyCards = document.querySelectorAll('.property-card');
+        propertyCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Add loading animation to images
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.addEventListener('load', function() {
+                this.style.opacity = '0';
+                this.style.transition = 'opacity 0.5s ease';
+                setTimeout(() => {
+                    this.style.opacity = '1';
+                }, 100);
+            });
+        });
+</script>
+</body>
+</html>

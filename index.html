@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/style.css">
+<style>
+    img {
+        opacity: 0;
+        transition: opacity 0.5s ease;
+    }
+</style>
     <title>Nueve Apartments • Luxury Living Redefined</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -985,16 +991,18 @@
             });
         });
 
-        // Add loading animation to images
+        // Add loading animation to images (fix for cached images)
         const images = document.querySelectorAll('img');
         images.forEach(img => {
-            img.addEventListener('load', function() {
-                this.style.opacity = '0';
-                this.style.transition = 'opacity 0.5s ease';
-                setTimeout(() => {
-                    this.style.opacity = '1';
-                }, 100);
-            });
+            function showImage() {
+                img.style.opacity = '1';
+            }
+            if (img.complete && img.naturalWidth !== 0) {
+                // Image already loaded (from cache)
+                showImage();
+            } else {
+                img.addEventListener('load', showImage);
+            }
         });
 </script>
 </body>
